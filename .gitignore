@@ -1,6 +1,4 @@
 __pycache__/
 *.py[cod]
-dist/
-*.zip
 .DS_Store
 .venv/

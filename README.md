@@ -60,8 +60,8 @@ Nexus Media 自带的资源搜索是围绕 TMDB 身份设计的：电影、剧�
 
 ## 安装
 
-1. 在 Nexus Media 的「插件中心 → 插件市场 → 安装本地插件」里选 `dist/alltypes_search@<版本>.zip`；
-   或把 `backend/ frontend/ manifest.json` 打成 zip 手动安装。
+1. 下载本仓库 `dist/alltypes_search@1.5.7.zip`，在 Nexus Media 的「插件中心 → 插件市场 → 安装本地插件」里上传；
+   或改完源码后 `python build.py` 自己打包（产物只含 `backend/ frontend/ manifest.json` + LICENSE/README）。
 2. 启用插件 → 左侧「插件中心 → 全类型搜索」。
 3. 首次进入点右上角「配置」，填 Jackett 地址与 API Key（其余保持默认即可）。
 

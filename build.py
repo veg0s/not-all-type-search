@@ -11,8 +11,10 @@ import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-EXCLUDE_DIRS = {"dist", "_dev", "__pycache__", ".git"}
-EXCLUDE_FILES = {"_local_check.py", "build.py"}
+# 只打插件运行必需的内容；docs/ .git/ dist/ 等不进包
+INCLUDE_DIRS = {"backend", "frontend"}
+INCLUDE_FILES = {"manifest.json", "README.md", "LICENSE"}
+EXCLUDE_NAMES = {"__pycache__", ".DS_Store"}
 
 
 def iter_files():
@@ -20,11 +22,12 @@ def iter_files():
         if not path.is_file():
             continue
         rel = path.relative_to(ROOT)
-        if rel.parts and rel.parts[0] in EXCLUDE_DIRS:
+        if len(rel.parts) == 1:
+            if rel.name not in INCLUDE_FILES:
+                continue
+        elif rel.parts[0] not in INCLUDE_DIRS:
             continue
-        if len(rel.parts) == 1 and rel.name in EXCLUDE_FILES:
-            continue
-        if "__pycache__" in rel.parts or path.suffix == ".pyc":
+        if any(part in EXCLUDE_NAMES for part in rel.parts) or path.suffix == ".pyc":
             continue
         yield path, rel
 
