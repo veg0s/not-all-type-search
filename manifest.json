@@ -1,0 +1,43 @@
+{
+  "manifest_version": "1.0",
+  "id": "alltypes_search",
+  "name": "全类型搜索",
+  "version": "1.5.7",
+  "author": "veg0s",
+  "author_url": "",
+  "description": "按 torznab 大类（游戏主机 / 音频 / 电脑 / 成人 / 图书 / 其他）检索 Jackett 站点，并把选中的种子直接投递到 qBittorrent 对应子目录。配置统一在插件页面的「配置」抽屉里；电影、电视剧、动漫仍走系统内建流程。",
+  "category": "tool",
+  "tags": [
+    "jackett",
+    "torznab",
+    "search",
+    "download"
+  ],
+  "icon": "lucide:library-big",
+  "color": "#2563EB",
+  "min_app_version": "5.14.0",
+  "backend": {
+    "entry": "backend.plugin:AllTypesPlugin",
+    "api_prefix": "/api/plugin/alltypes_search",
+    "permissions": [],
+    "hooks": [],
+    "supports_run": false,
+    "dependencies": []
+  },
+  "frontend": {
+    "routes": [
+      {
+        "path": "search",
+        "component": "SearchPage",
+        "title": "全类型搜索",
+        "icon": "lucide:library-big",
+        "menu": true,
+        "order": 10
+      }
+    ],
+    "slots": [],
+    "settings": {
+      "fields": []
+    }
+  }
+}
