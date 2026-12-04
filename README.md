@@ -39,11 +39,14 @@ Nexus Media 自带的资源搜索是围绕 TMDB 身份设计的：电影、剧�
 
 ## 界面
 
-<img width="756" height="346" alt="image" src="https://github.com/user-attachments/assets/9cd803a7-329a-44cf-8e93-99bd3677f5c5" />
+### 插件市场卡片
 
-```
+<img width="378" height="173" alt="image" src="https://github.com/user-attachments/assets/9cd803a7-329a-44cf-8e93-99bd3677f5c5" />
 
-![界面截图](docs/screenshot.png)
+### 插件页面
+
+<img width="2220" height="1070" alt="image" src="https://github.com/user-attachments/assets/8c213a1c-5bba-44f3-a79b-99399cb06f04" />
+
 
 ---
 
